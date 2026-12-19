@@ -38,7 +38,6 @@ DineOut is a restaurant table booking mobile app UI/UX design project created us
 
 - **YouTube Demo Video:** [Watch Demo Video](https://youtu.be/ePDKZQPdIp0))
 
-- **YouTube Demo Video:** [Watch Demo Video](PASTE_YOUR_YOUTUBE_URL_HERE)
 - **Internship Blog Submission:** [Add after submission]
 
 ## Note
